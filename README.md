@@ -1,30 +1,32 @@
-# 🎬 StreamHub — Centre de Téléchargement Officiel (Windows 11 & Android TV)
+# 🎬 StreamHub — Centre de Téléchargement Officiel (`v1.6.1`) — Windows 11 & Google TV
 
-Bienvenue sur le dépôt de distribution public de **StreamHub** pour **Windows 11 (x64)** et **Android TV / Google TV**.
+Bienvenue sur le dépôt de distribution public de **StreamHub** pour **Windows 11 (x64)** et **Google TV / Android TV**.
 
-🌐 **[Découvrir la page de présentation interactive](https://sharklog76.github.io/StreamHub/)**
+🌐 **[Site Web de Présentation Interactif](https://sharklog76.github.io/StreamHub/)** •
+📚 **[Documentation & Wiki Complet](https://github.com/SharkLog76/StreamHub/blob/main/docs/wiki/Home.md)** •
+💻 **[Dépôt Principal StreamHub](https://github.com/SharkLog76/StreamHub)**
 
 ---
 
-### 📦 Télécharger la dernière version (`v1.2.3`)
+### 📦 Télécharger la dernière version (`v1.6.1`)
 
-👉 **[Télécharger StreamHub v1.2.3 (Dernière version)](https://github.com/SharkLog76/streamhub-releases/releases/latest)**
+👉 **[Télécharger StreamHub v1.6.1 (Dernière release officielle)](https://github.com/SharkLog76/streamhub-releases/releases/latest)**
 
-- **Windows 11 — `StreamHub-win-Setup.exe`** *(Recommandé)* : Installeur complet avec icônes Windows et mises à jour automatiques silencieuses Velopack.
+- **Windows 11 — `StreamHub-win-Setup.exe`** *(Recommandé)* : Installeur complet avec icônes Windows et mises à jour automatiques silencieuses **Velopack**.
 - **Windows 11 — `StreamHub-win-Portable.zip`** : Archive portable autonome prête à l'emploi sans installation.
-- **Android TV / Google TV — `StreamHub-AndroidTV.apk`** : Application TV native pilotable à la télécommande (D-Pad), mode Hybride WebView TV + Applis natives, Multi-Écrans et PiP TV.
+- **Google TV / Android TV — `StreamHub-AndroidTV.apk`** : Application TV native `v1.6.1` (`Media3 ExoPlayer` + `Jetpack Compose` + WebView TV) 100 % D-Pad avec Hub IPTV Plex/Jellyfin, filtres multisélectifs persistants, Multi-Écrans hybride et 5 thèmes visuels.
 
 ---
 
-### 🌟 Aperçu de l'Application (Windows 11 & Android TV)
+### 🌟 Aperçu de l'Application (Windows 11 & Google TV)
 
-| Interface Windows 11 (Fluent Design 2) | Multi-Split-Screen Windows 11 |
+| Interface Windows 11 | Multi-Split-Screen Windows 11 |
 | :---: | :---: |
 | ![Vue Principale](assets/screenshots/streamhub_main_dashboard.png) | ![Split-Screen](assets/screenshots/streamhub_splitscreen.png) |
 
-| Accueil Android TV (D-Pad 1080p) | Multi-Écrans Android TV |
+| Accueil Google TV (D-Pad 1080p) | Multi-Écrans Google TV |
 | :---: | :---: |
-| ![Android TV Home](assets/screenshots/streamhub_tv_home.png) | ![Android TV Split](assets/screenshots/streamhub_tv_split.png) |
+| ![Google TV Home](assets/screenshots/streamhub_tv_home.png) | ![Google TV Split](assets/screenshots/streamhub_tv_split.png) |
 
 | Palette de Commandes (`Ctrl+K`) |
 | :---: |
@@ -32,29 +34,49 @@ Bienvenue sur le dépôt de distribution public de **StreamHub** pour **Windows 
 
 ---
 
-### ⚡ Points Forts de la v1.2.3
+### ⚡ Nouveautés & Points Forts jusqu'à la `v1.6.1`
 
-- **13 Plateformes avec Vraies Icônes & Comptes Personnalisés** : Netflix, YouTube, Twitch, Spotify, Deezer, Disney+, Prime Video, Crunchyroll, Apple TV+, Canal+, Pluto TV, Molotov TV, Plex — avec leurs logos officiels, un bandeau latéral filtré sur vos services activés et l'ajout de comptes custom.
-- **Picture-in-Picture (PiP) Redimensionnable & Déplaçable** : Fenêtre flottante Always-on-Top sans barre de titre native, redimensionnable librement par tous les bords et via les boutons **`-` / `+`**, déplaçable à la souris, avec mémorisation de la taille.
-- **Multi-Split-Screen Illimité** : Affichez 2, 3, 4+ flux simultanément en grille dynamique avec choix **« Conserver le son de tous »**, **« Solo au survol »** ou contrôle audio par tuile.
-- **Plein Écran sans Bordure (`F11`) & Zone de Notification** : Profitez d'une immersion vidéo totale ou gardez Spotify/Deezer actifs dans la zone de notification Windows 11 lors de la fermeture.
-- **DRM Matériel 1080p/4K, Auto-Skip & AdBlock** : PlayReady SL3000 / Widevine L1, saut automatique des génériques et filtrage réseau ciblé des publicités.
-- **Mises à Jour Silencieuses Velopack** : Téléchargement transparent en arrière-plan et notification Toast Windows 11.
+- **Interface Plex / Jellyfin Plein Cadre (`Ctrl+H`) & 5 Thèmes Cinéma** :
+  - Disparition du bandeau latéral fixe pour offrir **100 % de l'écran** aux vidéos, avec barre supérieure glass unifiée (`Sources ▾`), Dashboard Général d'accueil (Reprises IPTV + Watchlist transversales) et **5 thèmes changeables à chaud** sur Windows 11 et Google TV : *Plex Cinéma* (`plex_amber`), *Jellyfin Nébuleuse* (`jellyfin_purple`), *OLED Émeraude* (`oled_emerald`), *Cinéma Crimson* (`crimson_stage`) et *Saphir Boréal* (`arctic_blue`).
+- **Client IPTV Xtream Codes Natif (`FFmpegInteropX` / `Media3 ExoPlayer`)** :
+  - **Filtres multisélectifs persistants `Pays` & `Années`** conservés après fermeture (Windows & Google TV) avec filtrage dynamique du bandeau latéral des catégories.
+  - **Catalogue virtualisé ultra-fluide**, recherche avec debounce (`240 ms`), défilement molette naturel, sélection de pistes audio et bascule auto `.m3u8` / `.ts`.
+  - **Suivi de lecture Plex** : Live TV + EPG, Reprises exactes avec suppression unitaire (`✕`) ou globale (`🗑 Tout retirer`), Watchlist, Playlists, marquage manuel **`✓ Lu`** / **`✓ Tout marquer lu`** + auto à 92 %.
+  - **Auto-Skip Intro/Outro & Enchaînement Automatique** : chapitres FFmpeg ou délais configurables, compte à rebours HUD, enchaînement d'épisodes fluide inter-saisons (même depuis le Dashboard/Reprises).
+  - **Catalogue Mini-PiP & HUD Plein Écran** : retour au catalogue sans couper la vidéo et contrôles plein écran auto-masquants au survol de la souris.
+  - **Contournement VPN intégré** : liaison à l'interface réseau physique, routage `/32` Windows, relais HTTP local transparent et bascule multi-hôtes rapide.
+- **13 Plateformes SVOD/Audio + Sources Custom & Multi-Split-Screen Hybride (`Ctrl+S`)** :
+  - Netflix, YouTube, Twitch, Spotify, Deezer, Disney+, Prime Video, Crunchyroll, Apple TV+, Canal+, Pluto TV, Molotov TV, Plex — mixables en Multi-Split-Screen avec les flux IPTV (y compris sur Google TV avec tuiles ExoPlayer dédiées et sélecteur D-Pad).
+- **Productivité & Confort Windows 11** :
+  - **PiP Always-on-Top libre (`Alt+P`)** redimensionnable et déplaçable, **Plein Écran sans bordure (`F11` / `Alt+Entrée`)**, **Zone de notification silencieuse** (pause + mute auto), **Popups vidéo auxiliaires**, **AdBlock**, **DRM matériel 1080p/4K (PlayReady SL3000 & Widevine L1)** et **mises à jour silencieuses Velopack**.
 
 ---
 
-### ⌨️ Raccourcis Essentiels
+### ⌨️ Raccourcis Clavier Windows 11
 
 | Raccourci | Action |
 | :--- | :--- |
+| `Ctrl + H` | Afficher / masquer le Dashboard Général |
 | `Ctrl + K` | Palette de commandes rapide |
-| `Alt + P` | Picture-in-Picture (PiP) |
-| `Ctrl + S` | Multi-Split-Screen |
-| `F11` | Plein écran sans bordure |
-| `Ctrl + M` | Couper / Rétablir le son |
+| `Ctrl + S` | Multi-Split-Screen (SVOD & IPTV) |
+| `Alt + P` | Picture-in-Picture (PiP) Always-on-Top |
+| `F11` / `Alt + Entrée` | Plein écran sans bordure |
+| `Ctrl + M` | Couper / Rétablir le son global |
 | `Ctrl + Tab` | Passer au flux suivant |
+| `F5` | Actualiser la source active |
+| `Échap` (`Esc`) | Quitter plein écran, palette, PiP ou superposition |
+
+---
+
+### 📚 Guides Détaillés (Wiki)
+
+- [🏠 Accueil du Wiki](https://github.com/SharkLog76/StreamHub/blob/main/docs/wiki/Home.md)
+- [🎨 Dashboard Général & 5 Thèmes](https://github.com/SharkLog76/StreamHub/blob/main/docs/wiki/Dashboard-et-Themes.md)
+- [🍿 Guide Complet IPTV Plex / Jellyfin](https://github.com/SharkLog76/StreamHub/blob/main/docs/wiki/Guide-IPTV-Plex.md)
+- [⚡ Multi-Split-Screen, PiP, Raccourcis & VPN](https://github.com/SharkLog76/StreamHub/blob/main/docs/wiki/Multi-Split-PiP-et-VPN.md)
+- [📺 Guide Google TV / Android TV](https://github.com/SharkLog76/StreamHub/blob/main/docs/wiki/Google-TV-et-Android-TV.md)
 
 ---
 
 ### ℹ️ Informations Légales
-Ce produit est sous licence propriétaire fermée. Tous droits réservés &copy; 2026 StreamHub.
+Ce produit est sous licence propriétaire fermée. Aucun contenu multimédia ni abonnement n'est fourni. Tous droits réservés &copy; 2026 **StreamHub**.
