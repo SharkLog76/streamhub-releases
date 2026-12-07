@@ -18,19 +18,19 @@ Bienvenue sur le dépôt de distribution public de **StreamHub** pour **Windows 
 
 ---
 
-### 🌟 Aperçu de l'Application (Windows 11 & Google TV)
+### 🌟 Aperçu de l'Application (Windows 11 & Google TV `v1.6.1`)
 
-| Interface Windows 11 | Multi-Split-Screen Windows 11 |
+| Dashboard Général Plex (`Ctrl+H`) | Client IPTV Plex (Pays/Années & `✓ Lu`) |
 | :---: | :---: |
-| ![Vue Principale](assets/screenshots/streamhub_main_dashboard.png) | ![Split-Screen](assets/screenshots/streamhub_splitscreen.png) |
+| ![Dashboard Général Windows 11](assets/screenshots/streamhub_main_dashboard.png) | ![Client IPTV Plex](assets/screenshots/streamhub_iptv_plex.png) |
 
-| Accueil Google TV (D-Pad 1080p) | Multi-Écrans Google TV |
+| Multi-Split-Screen Hybride (IPTV + WebView) | Palette de Commandes (`Ctrl+K`) |
+| :---: | :---: |
+| ![Split-Screen](assets/screenshots/streamhub_splitscreen.png) | ![Palette de Commandes](assets/screenshots/streamhub_command_palette.png) |
+
+| Accueil Google TV (D-Pad 1080p) | Multi-Écrans Google TV (Media3 + WebView) |
 | :---: | :---: |
 | ![Google TV Home](assets/screenshots/streamhub_tv_home.png) | ![Google TV Split](assets/screenshots/streamhub_tv_split.png) |
-
-| Palette de Commandes (`Ctrl+K`) |
-| :---: |
-| ![Palette de Commandes](assets/screenshots/streamhub_command_palette.png) |
 
 ---
 
