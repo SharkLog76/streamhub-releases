@@ -1,28 +1,33 @@
-# 🎬 StreamHub — Centre de Téléchargement Officiel (`v1.7.0`) — Windows 11 & Google TV
+# 🎬 StreamHub — Centre de Téléchargement Officiel (`v1.7.1`) — Windows 11 & Google TV
 
 Bienvenue sur le dépôt de distribution public de **StreamHub** pour **Windows 11 (x64)** et **Google TV / Android TV**.
 
 🌐 **[Site Web de Présentation Interactif](https://sharklog76.github.io/StreamHub/)** •
 📚 **[Documentation & Wiki Complet](https://github.com/SharkLog76/StreamHub/blob/main/docs/wiki/Home.md)** •
+🌍 **[Guide VPN & NordVPN Sync Auto](https://github.com/SharkLog76/StreamHub/blob/main/docs/wiki/Configuration-VPN-NordVPN.md)** •
 💻 **[Dépôt Principal StreamHub](https://github.com/SharkLog76/StreamHub)**
 
 ---
 
-### 📦 Télécharger la dernière version (`v1.7.0`)
+### 📦 Télécharger la dernière version (`v1.7.1`)
 
-👉 **[Télécharger StreamHub v1.7.0 (Dernière release officielle)](https://github.com/SharkLog76/streamhub-releases/releases/latest)**
+👉 **[Télécharger StreamHub v1.7.1 (Dernière release officielle)](https://github.com/SharkLog76/streamhub-releases/releases/latest)**
 
 - **Windows 11 — `StreamHub-win-Setup.exe`** *(Recommandé)* : Installeur complet avec icônes Windows et mises à jour automatiques silencieuses **Velopack**.
 - **Windows 11 — `StreamHub-win-Portable.zip`** : Archive portable autonome prête à l'emploi sans installation.
-- **Google TV / Android TV — `StreamHub-AndroidTV.apk`** : Application TV native `v1.7.0` (`Media3 ExoPlayer` + `Jetpack Compose` + WebView TV) 100 % D-Pad avec Hub IPTV Plex/Jellyfin, filtres multisélectifs persistants, sélecteur pays/VPN par flux, Multi-Écrans hybride et 5 thèmes visuels.
+- **Google TV / Android TV — `StreamHub-AndroidTV.apk`** : Application TV native `v1.7.1` (`Media3 ExoPlayer` + `Jetpack Compose` + WebView TV) 100 % D-Pad avec Hub IPTV Plex/Jellyfin, filtres multisélectifs persistants, Sync Auto NordVPN & sélecteur pays auto-filtré, Multi-Écrans hybride et 5 thèmes visuels.
 
 ---
 
-### 🌟 Aperçu de l'Application (Windows 11 & Google TV `v1.7.0`)
+### 🌟 Aperçu de l'Application (Windows 11 & Google TV `v1.7.1`)
 
 | Dashboard Général Plex (`Ctrl+H`) | Client IPTV Plex (Pays/Années & `✓ Lu`) |
 | :---: | :---: |
 | ![Dashboard Général Windows 11](assets/screenshots/streamhub_main_dashboard.png) | ![Client IPTV Plex](assets/screenshots/streamhub_iptv_plex.png) |
+
+| Config VPN Simplifiée (Sync Auto NordVPN) | Sélecteur Pays Auto-Filtré & Multi-Split |
+| :---: | :---: |
+| ![Config NordVPN Sync Auto](assets/screenshots/vpn_settings_nordvpn.png) | ![Sélecteur Pays Auto-Filtré](assets/screenshots/vpn_topbar_autocomplete.png) |
 
 | Multi-Split-Screen Hybride (IPTV + WebView) | Palette de Commandes (`Ctrl+K`) |
 | :---: | :---: |
@@ -34,9 +39,9 @@ Bienvenue sur le dépôt de distribution public de **StreamHub** pour **Windows 
 
 ---
 
-### ⚡ Nouveautés & Points Forts jusqu'à la `v1.7.0`
+### ⚡ Nouveautés & Points Forts jusqu'à la `v1.7.1`
 
-- **Géolocalisation & VPN Multi-Flux par source (`v1.7.0`)** : sélecteur de pays dynamique avec autocomplétion clavier dans la barre du haut pour **chaque flux** (plateformes existantes, sources custom **et** IPTV), paramétrage général **SOCKS5 / HTTP Proxy** (NordVPN Service Credentials, Surfshark, custom...) et **WireGuard `.conf`** dans Réglages, sans perte de sessions.
+- **Géolocalisation & VPN Multi-Flux Simplifié (`v1.7.1` — Sync Auto NordVPN)** : saisissez une fois vos identifiants de service NordVPN (ou scannez un dossier WireGuard `.conf`) dans Réglages pour synchroniser **120+ pays** en 1 clic. La barre supérieure s'auto-filtre sur vos pays actifs et isole chaque flux (`SVOD`, `Custom` & `IPTV`) via relais TLS `:89` / SOCKS5 local sans perdre vos sessions. 👉 **[Lire le guide NordVPN / WireGuard](https://github.com/SharkLog76/StreamHub/blob/main/docs/wiki/Configuration-VPN-NordVPN.md)**
 
 - **Interface Plex / Jellyfin Plein Cadre (`Ctrl+H`) & 5 Thèmes Cinéma** :
   - Disparition du bandeau latéral fixe pour offrir **100 % de l'écran** aux vidéos, avec barre supérieure glass unifiée (`Sources ▾`), Dashboard Général d'accueil (Reprises IPTV + Watchlist transversales) et **5 thèmes changeables à chaud** sur Windows 11 et Google TV : *Plex Cinéma* (`plex_amber`), *Jellyfin Nébuleuse* (`jellyfin_purple`), *OLED Émeraude* (`oled_emerald`), *Cinéma Crimson* (`crimson_stage`) et *Saphir Boréal* (`arctic_blue`).
@@ -73,6 +78,7 @@ Bienvenue sur le dépôt de distribution public de **StreamHub** pour **Windows 
 ### 📚 Guides Détaillés (Wiki)
 
 - [🏠 Accueil du Wiki](https://github.com/SharkLog76/StreamHub/blob/main/docs/wiki/Home.md)
+- [🌍 Configuration VPN (NordVPN Sync Auto, WireGuard & Proxy)](https://github.com/SharkLog76/StreamHub/blob/main/docs/wiki/Configuration-VPN-NordVPN.md)
 - [🎨 Dashboard Général & 5 Thèmes](https://github.com/SharkLog76/StreamHub/blob/main/docs/wiki/Dashboard-et-Themes.md)
 - [🍿 Guide Complet IPTV Plex / Jellyfin](https://github.com/SharkLog76/StreamHub/blob/main/docs/wiki/Guide-IPTV-Plex.md)
 - [⚡ Multi-Split-Screen, PiP, Raccourcis & VPN](https://github.com/SharkLog76/StreamHub/blob/main/docs/wiki/Multi-Split-PiP-et-VPN.md)
