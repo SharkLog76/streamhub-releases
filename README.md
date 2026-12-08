@@ -1,4 +1,4 @@
-# 🎬 StreamHub — Centre de Téléchargement Officiel (`v1.6.1`) — Windows 11 & Google TV
+# 🎬 StreamHub — Centre de Téléchargement Officiel (`v1.7.0`) — Windows 11 & Google TV
 
 Bienvenue sur le dépôt de distribution public de **StreamHub** pour **Windows 11 (x64)** et **Google TV / Android TV**.
 
@@ -8,17 +8,17 @@ Bienvenue sur le dépôt de distribution public de **StreamHub** pour **Windows 
 
 ---
 
-### 📦 Télécharger la dernière version (`v1.6.1`)
+### 📦 Télécharger la dernière version (`v1.7.0`)
 
-👉 **[Télécharger StreamHub v1.6.1 (Dernière release officielle)](https://github.com/SharkLog76/streamhub-releases/releases/latest)**
+👉 **[Télécharger StreamHub v1.7.0 (Dernière release officielle)](https://github.com/SharkLog76/streamhub-releases/releases/latest)**
 
 - **Windows 11 — `StreamHub-win-Setup.exe`** *(Recommandé)* : Installeur complet avec icônes Windows et mises à jour automatiques silencieuses **Velopack**.
 - **Windows 11 — `StreamHub-win-Portable.zip`** : Archive portable autonome prête à l'emploi sans installation.
-- **Google TV / Android TV — `StreamHub-AndroidTV.apk`** : Application TV native `v1.6.1` (`Media3 ExoPlayer` + `Jetpack Compose` + WebView TV) 100 % D-Pad avec Hub IPTV Plex/Jellyfin, filtres multisélectifs persistants, Multi-Écrans hybride et 5 thèmes visuels.
+- **Google TV / Android TV — `StreamHub-AndroidTV.apk`** : Application TV native `v1.7.0` (`Media3 ExoPlayer` + `Jetpack Compose` + WebView TV) 100 % D-Pad avec Hub IPTV Plex/Jellyfin, filtres multisélectifs persistants, sélecteur pays/VPN par flux, Multi-Écrans hybride et 5 thèmes visuels.
 
 ---
 
-### 🌟 Aperçu de l'Application (Windows 11 & Google TV `v1.6.1`)
+### 🌟 Aperçu de l'Application (Windows 11 & Google TV `v1.7.0`)
 
 | Dashboard Général Plex (`Ctrl+H`) | Client IPTV Plex (Pays/Années & `✓ Lu`) |
 | :---: | :---: |
@@ -34,7 +34,9 @@ Bienvenue sur le dépôt de distribution public de **StreamHub** pour **Windows 
 
 ---
 
-### ⚡ Nouveautés & Points Forts jusqu'à la `v1.6.1`
+### ⚡ Nouveautés & Points Forts jusqu'à la `v1.7.0`
+
+- **Géolocalisation & VPN Multi-Flux par source (`v1.7.0`)** : sélecteur de pays dynamique avec autocomplétion clavier dans la barre du haut pour **chaque flux** (plateformes existantes, sources custom **et** IPTV), paramétrage général **SOCKS5 / HTTP Proxy** (NordVPN Service Credentials, Surfshark, custom...) et **WireGuard `.conf`** dans Réglages, sans perte de sessions.
 
 - **Interface Plex / Jellyfin Plein Cadre (`Ctrl+H`) & 5 Thèmes Cinéma** :
   - Disparition du bandeau latéral fixe pour offrir **100 % de l'écran** aux vidéos, avec barre supérieure glass unifiée (`Sources ▾`), Dashboard Général d'accueil (Reprises IPTV + Watchlist transversales) et **5 thèmes changeables à chaud** sur Windows 11 et Google TV : *Plex Cinéma* (`plex_amber`), *Jellyfin Nébuleuse* (`jellyfin_purple`), *OLED Émeraude* (`oled_emerald`), *Cinéma Crimson* (`crimson_stage`) et *Saphir Boréal* (`arctic_blue`).
