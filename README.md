@@ -1,4 +1,4 @@
-# 🎬 StreamHub — Centre de Téléchargement Officiel (`v1.7.2`) — Windows 11 & Google TV
+# 🎬 StreamHub — Centre de Téléchargement Officiel (`v1.8.0`) — Windows 11 & Google TV
 
 Bienvenue sur le dépôt de distribution public de **StreamHub** pour **Windows 11 (x64)** et **Google TV / Android TV**.
 
@@ -9,25 +9,25 @@ Bienvenue sur le dépôt de distribution public de **StreamHub** pour **Windows 
 
 ---
 
-### 📦 Télécharger la dernière version (`v1.7.2`)
+### 📦 Télécharger la dernière version (`v1.8.0`)
 
-👉 **[Télécharger StreamHub v1.7.2 (Dernière release officielle)](https://github.com/SharkLog76/streamhub-releases/releases/latest)**
+👉 **[Télécharger StreamHub v1.8.0 (Dernière release officielle)](https://github.com/SharkLog76/streamhub-releases/releases/latest)**
 
 - **Windows 11 — `StreamHub-win-Setup.exe`** *(Recommandé)* : Installeur complet avec icônes Windows et mises à jour automatiques silencieuses **Velopack**.
 - **Windows 11 — `StreamHub-win-Portable.zip`** : Archive portable autonome prête à l'emploi sans installation.
-- **Google TV / Android TV — `StreamHub-AndroidTV.apk`** : Application TV native `v1.7.2` (`Media3 ExoPlayer` + `Jetpack Compose` + WebView TV) 100 % D-Pad avec Hub IPTV Plex/Jellyfin, filtres multisélectifs persistants, Sync Auto NordVPN / Mullvad & sélecteur pays auto-filtré, Multi-Écrans hybride et 5 thèmes visuels.
+- **Google TV / Android TV — `StreamHub-AndroidTV.apk`** : Application TV native `v1.8.0` (`Media3 ExoPlayer` + `Jetpack Compose` + WebView TV) 100 % D-Pad avec Profils IPTV + PIN + Classification ARCOM, Hub IPTV Plex/Jellyfin, filtres multisélectifs persistants, Sync Auto VPN, Multi-Écrans hybride et 5 thèmes visuels.
 
 ---
 
-### 🌟 Aperçu de l'Application (Windows 11 & Google TV `v1.7.2`)
+### 🌟 Aperçu de l'Application (Windows 11 & Google TV `v1.8.0`)
 
 | Dashboard Général Plex (`Ctrl+H`) | Client IPTV Plex (Pays/Années & `✓ Lu`) |
 | :---: | :---: |
 | ![Dashboard Général Windows 11](assets/screenshots/streamhub_main_dashboard.png) | ![Client IPTV Plex](assets/screenshots/streamhub_iptv_plex.png) |
 
-| Config VPN Simplifiée (Sync Auto NordVPN) | Sélecteur Pays Auto-Filtré & Multi-Split |
+| Profils IPTV, Code PIN & Classification ARCOM | Config VPN Universelle (Tous VPN en 1 clic) |
 | :---: | :---: |
-| ![Config NordVPN Sync Auto](assets/screenshots/vpn_settings_nordvpn.png) | ![Sélecteur Pays Auto-Filtré](assets/screenshots/vpn_topbar_autocomplete.png) |
+| ![Profils IPTV ARCOM & PIN](assets/screenshots/iptv_profiles_arcom.png) | ![Config NordVPN Sync Auto](assets/screenshots/vpn_settings_nordvpn.png) |
 
 | Multi-Split-Screen Hybride (IPTV + WebView) | Palette de Commandes (`Ctrl+K`) |
 | :---: | :---: |
@@ -39,7 +39,9 @@ Bienvenue sur le dépôt de distribution public de **StreamHub** pour **Windows 
 
 ---
 
-### ⚡ Nouveautés & Points Forts jusqu'à la `v1.7.2`
+### ⚡ Nouveautés & Points Forts jusqu'à la `v1.8.0`
+
+- **Profils d'Usage IPTV (Netflix / Disney+), Code PIN & Classification Française ARCOM (`v1.8.0`)** : chaque membre de la famille dispose de ses propres favoris, Watchlist, playlists et reprises isolées (Windows 11 & Google TV), protégés par **code PIN** (4-8 chiffres) avec filtrage automatique du catalogue selon l'échelle française officielle **`TP` / `-10` / `-12` / `-16` / `-18`** + Mode strict Enfants. 👉 **[Voir le guide IPTV & Contrôle Parental](https://github.com/SharkLog76/StreamHub/blob/main/docs/wiki/Guide-IPTV-Plex.md)**
 
 - **Géolocalisation & VPN Multi-Flux Universel (`v1.7.2` — Tous VPN)** : Appli VPN Windows (NordVPN / Mullvad 0 mot de passe), NordVPN Jeton d'accès / SOCKS5 auto-repli sans 407, Mullvad & Surfshark 1 clic, import `.zip` WireGuard (`ProtonVPN`, `CyberGhost`, `PIA`, `Windscribe`) et import proxy multi-lignes — barre supérieure auto-filtrée par flux (`SVOD`, `Custom` & `IPTV`). 👉 **[Lire le guide universel VPN](https://github.com/SharkLog76/StreamHub/blob/main/docs/wiki/Configuration-VPN-NordVPN.md)**
 
