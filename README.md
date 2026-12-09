@@ -1,4 +1,4 @@
-# 🎬 StreamHub — Centre de Téléchargement Officiel (`v1.8.4`) — Windows 11 & Google TV
+# 🎬 StreamHub — Centre de Téléchargement Officiel (`v1.8.5`) — Windows 11 & Google TV
 
 Bienvenue sur le dépôt de distribution public de **StreamHub** pour **Windows 11 (x64)** et **Google TV / Android TV**.
 
@@ -9,17 +9,17 @@ Bienvenue sur le dépôt de distribution public de **StreamHub** pour **Windows 
 
 ---
 
-### 📦 Télécharger la dernière version (`v1.8.4`)
+### 📦 Télécharger la dernière version (`v1.8.5`)
 
-👉 **[Télécharger StreamHub v1.8.4 (Dernière release officielle)](https://github.com/SharkLog76/streamhub-releases/releases/latest)**
+👉 **[Télécharger StreamHub v1.8.5 (Dernière release officielle)](https://github.com/SharkLog76/streamhub-releases/releases/latest)**
 
 - **Windows 11 — `StreamHub-win-Setup.exe`** *(Recommandé)* : Installeur complet avec icônes Windows et mises à jour automatiques silencieuses **Velopack**.
 - **Windows 11 — `StreamHub-win-Portable.zip`** : Archive portable autonome prête à l'emploi sans installation.
-- **Google TV / Android TV — `StreamHub-AndroidTV.apk`** : Application TV native `v1.8.4` (`Media3 ExoPlayer` + `Jetpack Compose` + WebView TV) 100 % D-Pad dédiée exclusivement à l'IPTV et aux sources Web libres, avec Profils Trie instantanés, Catégories Logiques + **Mots-clés exclus D-Pad**, Cache IPTV 12h + forçage manuel, filtres multisélectifs persistants, Sync Auto VPN, Multi-Écrans hybride et 5 thèmes visuels.
+- **Google TV / Android TV — `StreamHub-AndroidTV.apk`** : Application TV native `v1.8.5` (`Media3 ExoPlayer` + `Jetpack Compose` + WebView TV) 100 % D-Pad dédiée exclusivement à l'IPTV et aux sources Web libres, avec Profils Trie instantanés, **Classification ARCOM enrichie en direct + cache persistant**, Catégories Logiques + **Mots-clés exclus D-Pad**, Cache IPTV 12h + forçage manuel, filtres multisélectifs persistants, Sync Auto VPN, Multi-Écrans hybride et 5 thèmes visuels.
 
 ---
 
-### 🌟 Aperçu de l'Application (Windows 11 & Google TV `v1.8.4`)
+### 🌟 Aperçu de l'Application (Windows 11 & Google TV `v1.8.5`)
 
 | Dashboard Général Plex (`Ctrl+H`) | Client IPTV Plex (Pays/Années & `✓ Lu`) |
 | :---: | :---: |
@@ -39,9 +39,9 @@ Bienvenue sur le dépôt de distribution public de **StreamHub** pour **Windows 
 
 ---
 
-### ⚡ Nouveautés & Points Forts jusqu'à la `v1.8.4`
+### ⚡ Nouveautés & Points Forts jusqu'à la `v1.8.5`
 
-- **Mots-Clés Exclus par Profil (`v1.8.4`), Catégories Logiques & Profils Trie 0-allocation** : renforcez la protection des profils `< 18` en excluant n'importe quel mot-clé sur les titres, catégories, genres et synopsis (frontières de mots sans faux positifs, joker préfixe `erot*`, preset **🛡️ Filtre renforcé `< 18`** et **pastilles rapides 1 clic à la télécommande TV**), en complément des **16 catégories logiques** (`🏷 Catégories`) et du moteur Trie ASCII zéro-allocation. 👉 **[Voir le guide IPTV & Contrôle Parental](https://github.com/SharkLog76/StreamHub/blob/main/docs/wiki/Guide-IPTV-Plex.md)**
+- **Classification ARCOM Enrichie Temps Réel, Playlists par Profil & Mots-Clés Exclus (`v1.8.5`)** : vérifie automatiquement en tâche de fond les genres et certifications réels (`get_vod_info` / `get_series_info` mémorisés en cache local) pour masquer immédiatement tout contenu `-16`/`-18` sur les profils `-12`, `-10` et `TP` (sans jamais déclasser un genre mature), compteurs de playlists strictement basés sur les éléments du profil actif, **mots-clés exclus** (joker préfixe `erot*`, preset **🛡️ Filtre renforcé `< 18`**, pastilles TV D-Pad) et **16 catégories logiques** (`🏷 Catégories`). 👉 **[Voir le guide IPTV & Contrôle Parental](https://github.com/SharkLog76/StreamHub/blob/main/docs/wiki/Guide-IPTV-Plex.md)**
 - **Profils d'Usage IPTV instantanés (Netflix / Disney+), Code PIN & Classification Française ARCOM** : chaque membre de la famille dispose de ses propres favoris, Watchlist, playlists et reprises isolées (Windows 11 & Google TV), protégés par **code PIN** (4-8 chiffres) avec filtrage automatique du catalogue en cache O(1) + calcul asynchrone selon l'échelle française officielle **`TP` / `-10` / `-12` / `-16` / `-18`** + Mode strict Enfants. 👉 **[Voir le guide IPTV & Contrôle Parental](https://github.com/SharkLog76/StreamHub/blob/main/docs/wiki/Guide-IPTV-Plex.md)**
 
 - **Géolocalisation & VPN Multi-Flux Universel (`v1.7.2` — Tous VPN)** : Appli VPN Windows (NordVPN / Mullvad 0 mot de passe), NordVPN Jeton d'accès / SOCKS5 auto-repli sans 407, Mullvad & Surfshark 1 clic, import `.zip` WireGuard (`ProtonVPN`, `CyberGhost`, `PIA`, `Windscribe`) et import proxy multi-lignes — barre supérieure auto-filtrée par flux (`SVOD`, `Custom` & `IPTV`). 👉 **[Lire le guide universel VPN](https://github.com/SharkLog76/StreamHub/blob/main/docs/wiki/Configuration-VPN-NordVPN.md)**
