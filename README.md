@@ -1,4 +1,4 @@
-# 🎬 StreamHub — Centre de Téléchargement Officiel (`v1.8.9`) — Windows 11 & Google TV
+# 🎬 StreamHub — Centre de Téléchargement Officiel (`v1.9.0`) — Windows 11 & Google TV
 
 Bienvenue sur le dépôt de distribution public de **StreamHub** pour **Windows 11 (x64)** et **Google TV / Android TV**.
 
@@ -9,17 +9,17 @@ Bienvenue sur le dépôt de distribution public de **StreamHub** pour **Windows 
 
 ---
 
-### 📦 Télécharger la dernière version (`v1.8.9`)
+### 📦 Télécharger la dernière version (`v1.9.0`)
 
-👉 **[Télécharger StreamHub v1.8.9 (Dernière release officielle)](https://github.com/SharkLog76/streamhub-releases/releases/latest)**
+👉 **[Télécharger StreamHub v1.9.0 (Dernière release officielle)](https://github.com/SharkLog76/streamhub-releases/releases/latest)**
 
 - **Windows 11 — `StreamHub-win-Setup.exe`** *(Recommandé)* : Installeur complet avec icônes Windows et mises à jour automatiques silencieuses **Velopack**.
 - **Windows 11 — `StreamHub-win-Portable.zip`** : Archive portable autonome prête à l'emploi sans installation.
-- **Google TV / Android TV — `StreamHub-AndroidTV.apk`** : Application TV & Mobile Paysage native `v1.8.9` (`Media3 ExoPlayer` + `Jetpack Compose` + WebView TV) 100 % D-Pad dédiée exclusivement à l'IPTV et aux sources Web libres, avec **correctif connexion IPTV sans erreur `EPERM` + repli auto réseau/VPN**, **clavier sans masquage plein écran sur smartphone paysage**, **Fiches Plex complètes (photos casting, musique thème & *Dans la même veine*)**, Profils Trie instantanés, **Classification ARCOM enrichie en direct**, Catégories Logiques + **Mots-clés exclus D-Pad**, Cache IPTV 12h + forçage manuel, filtres multisélectifs persistants, Sync Auto VPN, Multi-Écrans hybride et 5 thèmes visuels.
+- **Google TV / Android TV — `StreamHub-AndroidTV.apk`** : Application TV & Mobile native `v1.9.0` (`Media3 ExoPlayer` + `Jetpack Compose` + WebView TV) 100 % D-Pad dédiée exclusivement à l'IPTV et aux sources Web libres, avec **rotation automatique Portrait & Paysage sur smartphone**, **correctif connexion IPTV sans erreur `EPERM` + repli auto réseau/VPN**, **clavier sans masquage plein écran**, **Fiches Plex complètes (photos casting, musique thème & *Dans la même veine*)**, Profils Trie instantanés, **Classification ARCOM enrichie en direct**, Catégories Logiques + **Mots-clés exclus D-Pad**, Cache IPTV 12h + forçage manuel, filtres multisélectifs persistants, Sync Auto VPN, Multi-Écrans hybride et 5 thèmes visuels.
 
 ---
 
-### 🌟 Aperçu de l'Application (Windows 11 & Google TV `v1.8.9`)
+### 🌟 Aperçu de l'Application (Windows 11 & Google TV `v1.9.0`)
 
 | Dashboard Général Plex (`Ctrl+H`) | Client IPTV Plex (Pays/Années & `✓ Lu`) |
 | :---: | :---: |
@@ -39,7 +39,9 @@ Bienvenue sur le dépôt de distribution public de **StreamHub** pour **Windows 
 
 ---
 
-### ⚡ Nouveautés & Points Forts jusqu'à la `v1.8.9`
+### ⚡ Nouveautés & Points Forts jusqu'à la `v1.9.0`
+
+- **Rotation Portrait & Paysage automatique sur Smartphone Android (`v1.9.0`)** : Google TV / Android TV reste en paysage tandis que les téléphones s'adaptent automatiquement en portrait et en paysage (*Dashboard 2 colonnes, Catalogue/Paramètres/IPTV responsive, onglets horizontaux et Multi-Split 1×2*). 👉 **[Voir le guide Google TV / Android](https://github.com/SharkLog76/StreamHub/blob/main/docs/wiki/Google-TV-et-Android-TV.md)**
 
 - **Correctif Connexion & Ajout IPTV Android / Google TV (`EPERM`) (`v1.8.9`)** : suppression du bind réseau forcé hors VPN et repli automatique vers la connexion système standard si un VPN/pare-feu rejette le contournement (`EPERM`), avec diagnostic explicite en cas de blocage OS. 👉 **[Voir le guide Google TV / Android](https://github.com/SharkLog76/StreamHub/blob/main/docs/wiki/Google-TV-et-Android-TV.md)**
 
