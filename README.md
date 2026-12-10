@@ -1,4 +1,4 @@
-# 🎬 StreamHub — Centre de Téléchargement Officiel (`v2.0.1`) — Windows 11, Google TV, Android Mobile & iOS
+# 🎬 StreamHub — Centre de Téléchargement Officiel (`v2.0.2`) — Windows 11, Google TV, Android Mobile & iOS
 
 Bienvenue sur le dépôt de distribution public de **StreamHub** pour **Windows 11 (x64)**, **Google TV / Android TV**, **Android Mobile / Tablette** et **iOS (iPhone & iPad)**.
 
@@ -9,9 +9,9 @@ Bienvenue sur le dépôt de distribution public de **StreamHub** pour **Windows 
 
 ---
 
-### 📦 Télécharger la dernière version (`v2.0.1`)
+### 📦 Télécharger la dernière version (`v2.0.2`)
 
-👉 **[Télécharger StreamHub v2.0.1 (Dernière release officielle)](https://github.com/SharkLog76/streamhub-releases/releases/latest)**
+👉 **[Télécharger StreamHub v2.0.2 (Dernière release officielle)](https://github.com/SharkLog76/streamhub-releases/releases/latest)**
 
 - **Windows 11 — `StreamHub-win-Setup.exe`** *(Recommandé)* : Installeur complet avec icônes Windows, mises à jour automatiques **Velopack** et diffusion **Google Cast / DLNA / Miracast**.
 - **Windows 11 — `StreamHub-win-Portable.zip`** : Archive portable autonome prête à l'emploi sans installation.
@@ -21,7 +21,7 @@ Bienvenue sur le dépôt de distribution public de **StreamHub** pour **Windows 
 
 ---
 
-### 🌟 Aperçu de l'Application (`v2.0.1` Multi-Plateformes)
+### 🌟 Aperçu de l'Application (`v2.0.2` Multi-Plateformes)
 
 | Dashboard Général Plex (`Ctrl+H`) | Client IPTV Plex (Pays/Années & `✓ Lu`) |
 | :---: | :---: |
@@ -41,7 +41,9 @@ Bienvenue sur le dépôt de distribution public de **StreamHub** pour **Windows 
 
 ---
 
-### ⚡ Nouveautés & Points Forts jusqu'à la `v2.0.1`
+### ⚡ Nouveautés & Points Forts jusqu'à la `v2.0.2`
+
+- **Refonte Google TV / Android TV façon Plex (`v2.0.2`)** : rail de navigation Plex fixe + colonne genres indépendante + Spotlight Hero Accueil, **suppression du mode PiP / Mini-PiP sur TV**, boutons focalisés toujours lumineux (fin du fond noir), validation de profil fiable avec barre d'enregistrement fixe + récupération de focus clavier, parser JSON streaming sans OOM (Films VOD garantis + TV en direct priorisée) et lecture ExoPlayer fluide (`DefaultHttpDataSource` + `DefaultLoadControl` + écriture progression hors thread UI).
 
 - **Correctifs Google TV / Android TV — Focus Menus & Fluidité IPTV (`v2.0.1`)** : prise de focus D-Pad immédiate et verrouillage de l'arrière-plan sur tous les menus superposés (*Profils & PIN, Éditeur, Catégories/Mots-clés, Pays/Années, Audio/Sous-titres, Cast, Favoris, Playlists, Pays VPN*), navigation télécommande améliorée sur la recherche et les fiches Plex, et chargement ultra-rapide des listes Live/Films/Séries (cache mémoire + streaming GZip, sous-échantillonnage jaquettes `inSampleSize` + `LruCache`, lookups O(1) et EPG en lot).
 
