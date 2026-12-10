@@ -1,6 +1,6 @@
-# 🎬 StreamHub — Centre de Téléchargement Officiel (`v1.9.0`) — Windows 11 & Google TV
+# 🎬 StreamHub — Centre de Téléchargement Officiel (`v2.0.0`) — Windows 11, Google TV, Android Mobile & iOS
 
-Bienvenue sur le dépôt de distribution public de **StreamHub** pour **Windows 11 (x64)** et **Google TV / Android TV**.
+Bienvenue sur le dépôt de distribution public de **StreamHub** pour **Windows 11 (x64)**, **Google TV / Android TV**, **Android Mobile / Tablette** et **iOS (iPhone & iPad)**.
 
 🌐 **[Site Web de Présentation Interactif](https://sharklog76.github.io/StreamHub/)** •
 📚 **[Documentation & Wiki Complet](https://github.com/SharkLog76/StreamHub/blob/main/docs/wiki/Home.md)** •
@@ -9,17 +9,19 @@ Bienvenue sur le dépôt de distribution public de **StreamHub** pour **Windows 
 
 ---
 
-### 📦 Télécharger la dernière version (`v1.9.0`)
+### 📦 Télécharger la dernière version (`v2.0.0`)
 
-👉 **[Télécharger StreamHub v1.9.0 (Dernière release officielle)](https://github.com/SharkLog76/streamhub-releases/releases/latest)**
+👉 **[Télécharger StreamHub v2.0.0 (Dernière release officielle)](https://github.com/SharkLog76/streamhub-releases/releases/latest)**
 
-- **Windows 11 — `StreamHub-win-Setup.exe`** *(Recommandé)* : Installeur complet avec icônes Windows et mises à jour automatiques silencieuses **Velopack**.
+- **Windows 11 — `StreamHub-win-Setup.exe`** *(Recommandé)* : Installeur complet avec icônes Windows, mises à jour automatiques **Velopack** et diffusion **Google Cast / DLNA / Miracast**.
 - **Windows 11 — `StreamHub-win-Portable.zip`** : Archive portable autonome prête à l'emploi sans installation.
-- **Google TV / Android TV — `StreamHub-AndroidTV.apk`** : Application TV & Mobile native `v1.9.0` (`Media3 ExoPlayer` + `Jetpack Compose` + WebView TV) 100 % D-Pad dédiée exclusivement à l'IPTV et aux sources Web libres, avec **rotation automatique Portrait & Paysage sur smartphone**, **correctif connexion IPTV sans erreur `EPERM` + repli auto réseau/VPN**, **clavier sans masquage plein écran**, **Fiches Plex complètes (photos casting, musique thème & *Dans la même veine*)**, Profils Trie instantanés, **Classification ARCOM enrichie en direct**, Catégories Logiques + **Mots-clés exclus D-Pad**, Cache IPTV 12h + forçage manuel, filtres multisélectifs persistants, Sync Auto VPN, Multi-Écrans hybride et 5 thèmes visuels.
+- **Google TV / Android TV — `StreamHub-AndroidTV.apk`** : APK dédié TV (`com.sharklog76.streamhub.tv`) 100 % D-Pad, décodeur audio **FFmpeg** (AC3 / E-AC3 / DTS / TrueHD / MP2 / FLAC / Opus), Google Cast / AirPlay / DLNA et contrôle parental ARCOM.
+- **Android Mobile & Tablette — `StreamHub-Android.apk`** : APK tactile dédié (`com.sharklog76.streamhub.mobile`) avec rotation Portrait ↔ Paysage, anti-veille écran vidéo (`FLAG_KEEP_SCREEN_ON`), audio FFmpeg universel & diffusion Cast / AirPlay / DLNA.
+- **iOS (iPhone & iPad) — `StreamHub-iOS.ipa`** : Application native iOS 16+ (moteur universel **VLCKit**, AirPlay natif, Google Cast SDK, anti-veille `isIdleTimerDisabled`, contrôle parental ARCOM & Multi-Split) prête à installer via AltStore / SideStore / Sideloadly / TrollStore.
 
 ---
 
-### 🌟 Aperçu de l'Application (Windows 11 & Google TV `v1.9.0`)
+### 🌟 Aperçu de l'Application (`v2.0.0` Multi-Plateformes)
 
 | Dashboard Général Plex (`Ctrl+H`) | Client IPTV Plex (Pays/Années & `✓ Lu`) |
 | :---: | :---: |
@@ -39,7 +41,10 @@ Bienvenue sur le dépôt de distribution public de **StreamHub** pour **Windows 
 
 ---
 
-### ⚡ Nouveautés & Points Forts jusqu'à la `v1.9.0`
+### ⚡ Nouveautés & Points Forts jusqu'à la `v2.0.0`
+
+- **4 plateformes maintenues officiellement (`v2.0.0`)** : Windows 11, Google TV (`StreamHub-AndroidTV.apk`), Android Mobile tactile (`StreamHub-Android.apk`) et iOS (`StreamHub-iOS.ipa`). 👉 **[Voir le guide Android Mobile & iOS](https://github.com/SharkLog76/StreamHub/blob/main/docs/wiki/Android-Mobile-et-iOS.md)**
+- **Correctif Audio IPTV universel (FFmpeg / VLCKit) + Diffusion Cast / AirPlay / DLNA + Anti-Veille Mobile** : décodage AC3/E-AC3/DTS/TrueHD sur Android & TV, VLCKit sur iOS, relai LAN local pour Smart TV/Chromecast et maintien de l'écran actif pendant la lecture.
 
 - **Rotation Portrait & Paysage automatique sur Smartphone Android (`v1.9.0`)** : Google TV / Android TV reste en paysage tandis que les téléphones s'adaptent automatiquement en portrait et en paysage (*Dashboard 2 colonnes, Catalogue/Paramètres/IPTV responsive, onglets horizontaux et Multi-Split 1×2*). 👉 **[Voir le guide Google TV / Android](https://github.com/SharkLog76/StreamHub/blob/main/docs/wiki/Google-TV-et-Android-TV.md)**
 
