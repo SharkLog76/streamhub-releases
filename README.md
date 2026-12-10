@@ -1,4 +1,4 @@
-# 🎬 StreamHub — Centre de Téléchargement Officiel (`v2.0.0`) — Windows 11, Google TV, Android Mobile & iOS
+# 🎬 StreamHub — Centre de Téléchargement Officiel (`v2.0.1`) — Windows 11, Google TV, Android Mobile & iOS
 
 Bienvenue sur le dépôt de distribution public de **StreamHub** pour **Windows 11 (x64)**, **Google TV / Android TV**, **Android Mobile / Tablette** et **iOS (iPhone & iPad)**.
 
@@ -9,9 +9,9 @@ Bienvenue sur le dépôt de distribution public de **StreamHub** pour **Windows 
 
 ---
 
-### 📦 Télécharger la dernière version (`v2.0.0`)
+### 📦 Télécharger la dernière version (`v2.0.1`)
 
-👉 **[Télécharger StreamHub v2.0.0 (Dernière release officielle)](https://github.com/SharkLog76/streamhub-releases/releases/latest)**
+👉 **[Télécharger StreamHub v2.0.1 (Dernière release officielle)](https://github.com/SharkLog76/streamhub-releases/releases/latest)**
 
 - **Windows 11 — `StreamHub-win-Setup.exe`** *(Recommandé)* : Installeur complet avec icônes Windows, mises à jour automatiques **Velopack** et diffusion **Google Cast / DLNA / Miracast**.
 - **Windows 11 — `StreamHub-win-Portable.zip`** : Archive portable autonome prête à l'emploi sans installation.
@@ -21,7 +21,7 @@ Bienvenue sur le dépôt de distribution public de **StreamHub** pour **Windows 
 
 ---
 
-### 🌟 Aperçu de l'Application (`v2.0.0` Multi-Plateformes)
+### 🌟 Aperçu de l'Application (`v2.0.1` Multi-Plateformes)
 
 | Dashboard Général Plex (`Ctrl+H`) | Client IPTV Plex (Pays/Années & `✓ Lu`) |
 | :---: | :---: |
@@ -41,7 +41,9 @@ Bienvenue sur le dépôt de distribution public de **StreamHub** pour **Windows 
 
 ---
 
-### ⚡ Nouveautés & Points Forts jusqu'à la `v2.0.0`
+### ⚡ Nouveautés & Points Forts jusqu'à la `v2.0.1`
+
+- **Correctifs Google TV / Android TV — Focus Menus & Fluidité IPTV (`v2.0.1`)** : prise de focus D-Pad immédiate et verrouillage de l'arrière-plan sur tous les menus superposés (*Profils & PIN, Éditeur, Catégories/Mots-clés, Pays/Années, Audio/Sous-titres, Cast, Favoris, Playlists, Pays VPN*), navigation télécommande améliorée sur la recherche et les fiches Plex, et chargement ultra-rapide des listes Live/Films/Séries (cache mémoire + streaming GZip, sous-échantillonnage jaquettes `inSampleSize` + `LruCache`, lookups O(1) et EPG en lot).
 
 - **4 plateformes maintenues officiellement (`v2.0.0`)** : Windows 11, Google TV (`StreamHub-AndroidTV.apk`), Android Mobile tactile (`StreamHub-Android.apk`) et iOS (`StreamHub-iOS.ipa`). 👉 **[Voir le guide Android Mobile & iOS](https://github.com/SharkLog76/StreamHub/blob/main/docs/wiki/Android-Mobile-et-iOS.md)**
 - **Correctif Audio IPTV universel (FFmpeg / VLCKit) + Diffusion Cast / AirPlay / DLNA + Anti-Veille Mobile** : décodage AC3/E-AC3/DTS/TrueHD sur Android & TV, VLCKit sur iOS, relai LAN local pour Smart TV/Chromecast et maintien de l'écran actif pendant la lecture.
