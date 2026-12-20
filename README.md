@@ -1,4 +1,4 @@
-# 🎬 StreamHub — Centre de Téléchargement Officiel (`v2.0.15`) — Windows 11, Google TV & Android Mobile
+# 🎬 StreamHub — Centre de Téléchargement Officiel (`v2.0.16`) — Windows 11, Google TV & Android Mobile
 
 Bienvenue sur le dépôt de distribution public de **StreamHub** pour **Windows 11 (x64)**, **Google TV / Android TV** et **Android Mobile / Tablette**.
 
@@ -9,9 +9,9 @@ Bienvenue sur le dépôt de distribution public de **StreamHub** pour **Windows 
 
 ---
 
-### 📦 Télécharger la dernière version (`v2.0.15`)
+### 📦 Télécharger la dernière version (`v2.0.16`)
 
-👉 **[Télécharger StreamHub v2.0.15 (Dernière release officielle)](https://github.com/SharkLog76/streamhub-releases/releases/latest)**
+👉 **[Télécharger StreamHub v2.0.16 (Dernière release officielle)](https://github.com/SharkLog76/streamhub-releases/releases/latest)**
 
 - **Windows 11 — `StreamHub-win-Setup.exe`** *(Recommandé)* : Installeur complet avec icônes Windows, mises à jour automatiques **Velopack** et diffusion **Google Cast / DLNA / Miracast**.
 - **Windows 11 — `StreamHub-win-Portable.zip`** : Archive portable autonome prête à l'emploi sans installation.
@@ -20,7 +20,7 @@ Bienvenue sur le dépôt de distribution public de **StreamHub** pour **Windows 
 
 ---
 
-### 🌟 Aperçu de l'Application (`v2.0.15` Multi-Plateformes)
+### 🌟 Aperçu de l'Application (`v2.0.16` Multi-Plateformes)
 
 | Dashboard Général Plex (`Ctrl+H`) | Client IPTV Plex (Pays/Années & `✓ Lu`) |
 | :---: | :---: |
@@ -40,9 +40,9 @@ Bienvenue sur le dépôt de distribution public de **StreamHub** pour **Windows 
 
 ---
 
-### ⚡ Nouveautés & Points Forts (`v2.0.15`)
+### ⚡ Nouveautés & Points Forts (`v2.0.16`)
 
-- **Correctif démarrage Windows `0xC000027B` (`v2.0.15`)** : nettoyage complet du dossier de publication avant packaging Velopack pour garantir les bibliothèques `System.Text.Json 9.0.8` exactes et ajout de la journalisation `startup_crash.log`.
+- **Correctif démarrage Windows `0xC000027B` (`v2.0.16`)** : nettoyage complet du dossier de publication avant packaging Velopack pour garantir les bibliothèques `System.Text.Json 9.0.8` exactes et ajout de la journalisation `startup_crash.log`.
 - **Libération garantie du compte IPTV (`max_connections=1`) & Reprise Réseau/VPN (`v2.0.14`)** : fermeture synchrone des sockets TCP amont (`FIN`) avant toute bascule VPN/GeoVPN, passage en zone de notification, arrière-plan Android (`ON_STOP`) ou fermeture de l'app ; surveillance réseau temps réel (`NetworkChange` / `ConnectivityManager`) avec reprise automatique et catalogue exploitable hors ligne.
 - **Relais IPTV sérialisé & enchaînement d'épisodes fluide (`v2.0.7` → `v2.0.13`)** : sérialisation stricte par hôte dans `IptvLocalBypassRelay`, conservation de la route et de l'`User-Agent` gagnants entre épisodes, contournement IPv4 `IP_UNICAST_IF` et préservation des `Range` de seek.
 - **Détection automatique multi-signaux Intro/Outro (`v2.0.6`)** : chapitres MKV/MP4, sous-titres, énergie audio (`AudioEnergyObserverProcessor`) et apprentissage passif par série.
